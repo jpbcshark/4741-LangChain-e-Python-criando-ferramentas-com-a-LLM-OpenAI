@@ -12,7 +12,7 @@ Siga os passos abaixo para configurar seu ambiente e utilizar os scripts do proj
 **Windows:**
 ```bash
 python -m venv langchain
-langchain\Scripts\activate
+.\langchain\Scripts\Activate.ps1
 ```
 
 **Mac/Linux:**
@@ -25,7 +25,12 @@ source langchain/bin/activate
 
 Utilize o comando abaixo para instalar as bibliotecas necessárias:
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
+```
+
+No PowerShell, se preferir não ativar o ambiente virtual, execute a partir da pasta do projeto:
+```powershell
+.\langchain\Scripts\python.exe -m pip install -r .\requirements.txt
 ```
 
 ### 3. Configurar Chave da OpenAI
